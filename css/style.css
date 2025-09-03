@@ -1,0 +1,65 @@
+/* reset global */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/* definições das configurações globais*/
+
+body {
+
+    font-family: 'Lato', sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+@media query{}
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* o componente do post - o foco do nosso estudo*/
+
+.card {
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 700px;
+    background-color: #f0f4f8;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+
+}
+
+img {
+    width: 200px;
+}
+
+
+.card2{
+
+    display: flex;
+    flex-direction: row-reverse;
+       align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 700px;
+    background-color: #f0f4f8;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+
+}
+/* estilização dos elemetos filhos do css flexbox*/
